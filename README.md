@@ -1,4 +1,4 @@
-# 🚀 Freelance Portfolio — Hamid Abolhassani
+# 🚀 Freelance Portfolio — Hamideh Abolhassani
 
 A curated collection of three full-stack ready projects: a responsive landing page, a web-scraper automation script, and a Telegram e-commerce bot. All built with clean, dependency-light code.
 
@@ -38,7 +38,7 @@ Full e-commerce bot: product catalog, per-user shopping cart, step-by-step check
 
 ## فارسی — نسخه ایرانی
 
-# 🚀 پورتفولیوی فریلنسری — حمید ابولحسنی
+# 🚀 پورتفولیوی فریلنسری — حمیده ابوالحسنی
 
 مجموعه‌ای از سه پروژه کامل: لندینگ پیج ریسپانسیو، اسکریپت اتوماسیون و خزنده وب، و ربات فروشگاهی تلگرام. همه با کد تمیز و حداقل وابستگی.
 
