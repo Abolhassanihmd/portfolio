@@ -1,72 +1,58 @@
-# 🚀 Freelance Portfolio — Hamideh Abolhassani
+# 🎨 Digital Products Landing Page — "Rayeka"
 
-A curated collection of three full-stack ready projects: a responsive landing page, a web-scraper automation script, and a Telegram e-commerce bot. All built with clean, dependency-light code.
+A fully responsive, RTL (right-to-left) landing page for a digital products store. Built from scratch with vanilla HTML, CSS, and JavaScript — no frameworks.
 
 **🇮🇷 [نسخه فارسی](#فارسی---نسخه-ایرانی)**
 
-## 📂 Projects
+## ✨ Features
 
-### 1. 🎨 [Landing Page — Rayeka Store](./index.html)
-Responsive RTL landing page for a digital products store, built with vanilla HTML/CSS/JS.
-Interactive demo cart, scroll animations, validated contact form. **Live demo on GitHub Pages.**
+- **Fully responsive** — mobile, tablet, and desktop layouts
+- **Interactive demo shopping cart** with animated counter and toast notifications
+- **Sticky header** with glassmorphism effect on scroll
+- **Scroll-triggered reveal animations** (Intersection Observer API)
+- **Animated statistics counters** with Persian number formatting
+- **Contact form with client-side validation** (pure JavaScript)
+- **Persian typography** (Vazirmatn font) and RTL layout
 
-**Tech:** `HTML5` `CSS3` `JavaScript` · `01-landing-page/`
+## 🛠 Tech Stack
 
-### 2. 📊 [Price Tracker — Web Scraper](./02-price-tracker/price_tracker.py)
-Python automation script that monitors product prices on e-commerce sites (tested live on [Taaghche.com](https://taaghche.com)), stores history in Excel-compatible CSV, and reports changes.
+`HTML5` · `CSS3` (custom properties, grid, flexbox) · `JavaScript (Vanilla)` — zero dependencies
 
-**Tech:** `Python` `requests` `BeautifulSoup4` · `02-price-tracker/`
+## 🚀 Live Demo & Run
 
-### 3. 🤖 [Telegram Shop Bot](./03-telegram-bot/telegram_bot.py)
-Full e-commerce bot: product catalog, per-user shopping cart, step-by-step checkout, CSV order storage, and instant admin notifications.
+**Live:** [GitHub Pages link] — open `index.html` in any browser to run locally.
 
-**Tech:** `Python` `python-telegram-bot v21` · `03-telegram-bot/`
+## 📌 Notes
 
-## 🎯 Skills Demonstrated
-
-- Front-end development (RTL / Persian UI)
-- Web scraping & automation
-- API & bot development
-- Error handling & production mindset
-- Bilingual documentation (EN/FA)
-
-## 📬 Contact
-
-[LinkedIn] · [Telegram] · [Email] — available for freelance projects.
+This is a demo/portfolio project. In a production build, the contact form would POST to a backend endpoint via `fetch()`, and the cart would connect to a real payment gateway.
 
 ---
 
 ## فارسی — نسخه ایرانی
 
-# 🚀 پورتفولیوی فریلنسری — حمیده ابولحسنی
+# 🎨 لندینگ پیج فروشگاه محصولات دیجیتال «رایکا»
 
-مجموعه‌ای از سه پروژه کامل: لندینگ پیج ریسپانسیو، اسکریپت اتوماسیون و خزنده وب، و ربات فروشگاهی تلگرام. همه با کد تمیز و حداقل وابستگی.
+لندینگ پیج کاملاً ریسپانسیو با چیدمان راست‌به‌چپ (RTL) برای یک فروشگاه محصولات دیجیتال. طراحی و پیاده‌سازی از صفر با HTML، CSS و جاوااسکریپت خالص — بدون هیچ فریم‌ورکی.
 
-## 📂 پروژه‌ها
+## ✨ امکانات
 
-### ۱. 🎨 لندینگ پیج فروشگاه رایکا
-لندینگ پیج ریسپانسیو RTL برای فروشگاه محصولات دیجیتال با HTML/CSS/JS خالص. سبد خرید تعاملی، انیمیشن اسکرول، فرم تماس با اعتبارسنجی. **دموی زنده روی GitHub Pages.**
+- **کاملاً ریسپانسیو** — چیدمان اختصاصی موبایل، تبلت و دسکتاپ
+- **سبد خرید دموی تعاملی** با شمارنده انیمیشنی و پیام تأیید (Toast)
+- **هدر چسبان** با افکت شیشه‌ای (Glassmorphism) هنگام اسکرول
+- **انیمیشن ظاهر شدن عناصر** هنگام اسکرول (Intersection Observer)
+- **شمارنده‌های متحرک آمار** با نمایش اعداد فارسی
+- **فرم تماس با اعتبارسنجی سمت کلاینت** (جاوااسکریپت خالص)
+- **تایپوگرافی فارسی** (فونت وزیرمتن) و چیدمان RTL
 
-`HTML5` `CSS3` `JavaScript` · پوشه `01-landing-page/`
+## 🛠 تکنولوژی‌ها
 
-### ۲. 📊 ردیاب قیمت — خزنده وب
-اسکریپت پایتون برای پایش قیمت محصولات در سایت‌های فروشگاهی (تست‌شده روی طاقچه)، ذخیره سابقه در CSV سازگار با اکسل و گزارش تغییرات.
+`HTML5` · `CSS3` (متغیرها، گرید، فلکس‌باکس) · `JavaScript (Vanilla)` — بدون وابستگی
 
-`Python` `requests` `BeautifulSoup4` · پوشه `02-price-tracker/`
+## 🚀 اجرا
 
-### ۳. 🤖 ربات فروشگاهی تلگرام
-ربات کامل فروشگاهی: کاتالوگ محصولات، سبد خرید هر کاربر، ثبت سفارش مرحله‌ای، ذخیره سفارش‌ها در CSV و اعلان لحظه‌ای به مدیر.
+فایل `index.html` را در مرورگر باز کنید.
 
-`Python` `python-telegram-bot v21` · پوشه `03-telegram-bot/`
+## 📌 نکته
 
-## 🎯 مهارت‌های نمایش‌داده‌شده
+این پروژه یک نمونه‌کار نمایشی است. در نسخه واقعی، فرم تماس با `fetch()` به بک‌اند متصل می‌شود و سبد خرید به درگاه پرداخت واقعی وصل می‌شود.
 
-- توسعه فرانت‌اند (رابط فارسی و RTL)
-- خزنده وب و اتوماسیون
-- توسعه API و ربات
-- مدیریت خطا و نگاه تولیدی به کد
-- مستندسازی دوزبانه (EN/FA)
-
-## 📬 ارتباط
-
-[لینکدین] · [تلگرام] · [ایمیل] — آماده همکاری در پروژه‌های فریلنسری.
